@@ -181,9 +181,11 @@
       "id": "2026-12-02-li-what-you-get",
       "platform": "linkedin",
       "publishAt": "2026-12-02T12:40:00Z",
-      "status": "pending",
+      "status": "posted",
       "text": "People ask what they actually receive when the assistant takes a call. It is a text, and it looks like this:\n\nNew call, 7:42pm. Dave, 07xxx xxxxxx. Shower not draining upstairs, says it has been getting slower for a week. NR33. Asked how soon someone could look. Told him you would ring back tonight or first thing.\n\nThat is it. No app to learn, no dashboard to log into, no training.\n\nYou read it in ten seconds at the end of a job and decide whether it is worth ringing back tonight.\n\nThe best software for someone who works with their hands is usually the software they do not have to think about.",
-      "link": "https://pulsemint.co.uk"
+      "link": "https://pulsemint.co.uk",
+      "postedAt": "2026-12-02T14:00:22.976Z",
+      "remoteId": "urn:li:share:7533892826154205184"
     },
     {
       "id": "2026-12-02-fb-what-you-get",
