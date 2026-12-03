@@ -191,10 +191,12 @@
       "id": "2026-12-02-fb-what-you-get",
       "platform": "facebook",
       "publishAt": "2026-12-02T19:10:00Z",
-      "status": "pending",
+      "status": "posted",
       "text": "What you actually get is a text. Looks like this:\n\n\"New call, 7:42pm. Dave, 07xxx xxxxxx. Shower not draining upstairs, getting worse for a week. NR33. Asked how soon you could look.\"\n\nThat's it. No app, no dashboard, no logging in.\n\nYou read it in ten seconds in the van and decide if it's worth ringing back tonight.\n\nhttps://pulsemint.co.uk",
       "link": "https://pulsemint.co.uk",
-      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement."
+      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement.",
+      "postedAt": "2026-12-03T10:36:13.967Z",
+      "remoteId": "773344779189277_122189635868960635"
     },
     {
       "id": "2026-12-04-li-free-pilot",
