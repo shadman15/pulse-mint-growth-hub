@@ -52,13 +52,20 @@ today. Mention Pulsemint rarely and lightly.
 - **A consistent visual look** so their posts are recognisable in the feed.
   Real photos of the person, plus framework visuals and diagrams people save.
 
+## Keep it place-neutral
+
+Pulsemint serves small businesses and tradespeople across the UK, not one town.
+Never put a town, county, street, local landmark or local history in a post or
+on an image. That includes example scripts ("plumber in Lowestoft"), example
+contact names and Google-search examples. Use "near me" and generic names.
+
 ## The content mix
 
 Rotate through these five types. Never run two of the same type back to back.
 
 | Type | Share | What it is | Example |
 | --- | --- | --- | --- |
-| **The detour** | about 30% | A true story from somewhere else (history, a famous company, Lowestoft, pop culture) that turns into a lesson about getting work | Domino's 30 minutes, the Lowestoft herring fleet, Mariah Carey's 26 years |
+| **The detour** | about 30% | A true story from somewhere else (history, a famous company, pop culture) that turns into a lesson about getting work | Domino's 30 minutes, the Ritz-Carlton $2,000 rule, Mariah Carey's 26 years |
 | **The laugh** | about 20% | Something every tradesperson or small business owner will recognise and laugh at, then a real point | The contacts in every tradesperson's phone, three quotes and one turned up |
 | **Steal this** | about 25% | A script, sum or checklist they can use today. Built to be saved | The follow-up text after a quote, the review request, the Google listing checklist |
 | **The hard truth** | about 15% | A firm opinion people will agree or argue with | The busy month is the dangerous one |
@@ -103,7 +110,7 @@ a link only when the post is pointless without it.
 
 ## Images
 
-Every post gets an image. Cards are built in the brand style: dark green
+Every post gets an image. Cards are built in the brand style (generators live outside the repo; recreate with Playwright and the same values): dark green
 `#04110c`, mint `#34d399`, Inter, with `pulsemint.co.uk` in the corner. They are
 1200x1200 and saved to `public/social/`, which the site serves at
 `https://pulsemint.co.uk/social/<name>.png`.
@@ -120,9 +127,55 @@ Do not use company logos or anyone else's branding on a card. Mentioning the
 company by name in the text is fine.
 
 **What would help most:** real photos of Shadman, in the van, at the desk, on a
-call, around Lowestoft. Posts with a real face consistently outperform designed
+call, on a job. Posts with a real face consistently outperform designed
 cards. As soon as there is a folder of them in the repo, use one on every third
 or fourth post.
+
+## What the feed examples show (December 2026)
+
+Four high-performing image posts Shadman screenshotted from his own LinkedIn
+feed. Likes, comments and reposts as seen at the time.
+
+| Post | What the image is | Seen |
+| --- | --- | --- |
+| A curated list of 14 TED talks | Parchment-style graphic, serif type, a thumbnail beside every title, "repost and follow" line inside the image | 1,832 / 128 / 264 |
+| "Your website is AI's weakest source" | Big two-line headline, a hub-and-spoke diagram, three "your move" boxes, a stat strip along the bottom | 335 / 238 / 15 |
+| Key sales triggers | A dark illustrated tower in the middle, six labelled groups around it, tool logos in each | 177 / 103 / 4 |
+| Personal branding in 2026 vs 2027 | Two stacked cylinders side by side, three labelled layers, year in the headline | 815 / 158 / 61 |
+
+**Patterns:**
+1. **The headline is inside the image.** Readable at feed size without opening
+   the post, so the picture sells the click on its own.
+2. **A shape that explains the idea.** A tower, cylinders, a hub and spokes, a
+   list with thumbnails. The structure of the picture carries the argument,
+   rather than a list of bullet points on a plain background.
+3. **Built to be saved.** Dense but grouped and numbered, like a reference sheet.
+   People save it and repost it, and both count for far more than a like.
+4. **One bold claim or promise.** "Weakest source", "in 2 weeks", "vs 2027".
+5. **A short hook in the caption**, two or three lines, cut off at "more".
+6. **Recognisable branding.** A creator name tag or logo in a corner, and a
+   consistent look from post to post.
+7. **Curated lists of other people's stuff** work as well as original ideas.
+8. **Several of these get a lot of comments relative to likes.** Worth building
+   a question into the end of the post.
+
+**How we use them without copying:** borrow the techniques, never the look or
+the content. Stay in the Pulsemint brand (dark green, mint, Inter). Use our own
+subject matter and our own shapes. The leaky funnel, the nine saveable texts and
+the quote versus quote card come from these patterns and copy nothing from them.
+The audience is tradespeople on a phone, so keep the text bigger and simpler
+than the B2B examples: nothing on a card smaller than about 30px at 1200 wide.
+
+## Image formats
+
+- **Static card, 1200x1200 PNG:** the default.
+- **Animated GIF:** used once so far, the quote follow-up text appearing message
+  by message (`follow-up-text.gif`, LinkedIn only, the Facebook post keeps a
+  still). LinkedIn's image upload lists GIF as supported, but nobody has tested
+  one through `publish.mjs` yet, so check the first GIF post actually went out
+  animated. Facebook is not confirmed to animate a GIF posted as a photo, so use
+  a PNG there.
+- **Carousel and video:** still not possible. See "Not possible yet".
 
 ## Timing
 
