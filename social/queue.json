@@ -202,9 +202,11 @@
       "id": "2026-12-04-li-free-pilot",
       "platform": "linkedin",
       "publishAt": "2026-12-04T07:50:00Z",
-      "status": "pending",
+      "status": "posted",
       "text": "Every new customer starts with a free fortnight, and people keep asking what the catch is.\n\nThere isn't one, but there is a reason.\n\nNobody sensible hands their phone to something they have never heard. So for fourteen days it runs on your calls, you read what comes through, and you decide whether it caught anything you would otherwise have lost.\n\nIf it did not, you have lost ten minutes of setup time and you walk away.\n\nI would rather find out in two weeks that it is not right for your business than take your money for six months and have you resent it.",
-      "link": "https://pulsemint.co.uk"
+      "link": "https://pulsemint.co.uk",
+      "postedAt": "2026-12-04T08:07:03.185Z",
+      "remoteId": "urn:li:share:7534528683395448832"
     },
     {
       "id": "2026-12-04-fb-free-pilot",
