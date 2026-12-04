@@ -223,7 +223,9 @@
       "publishAt": "2026-12-07T08:10:00Z",
       "status": "pending",
       "text": "Something I changed this month after sitting and listening to call recordings.\n\nThe assistant used to ask for the caller's name first. Sensible on paper. In practice it made the call feel like a form being filled in, and a few people got impatient within seconds.\n\nNow it asks what the problem is first, and picks up the name along the way.\n\nShorter calls, more detail, less of that stiff feeling.\n\nI do not think you can build this sort of thing from a spec. You build a version, you listen to real people talking to it, and you fix what made them hesitate.",
-      "link": "https://pulsemint.co.uk"
+      "link": "https://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/problem-first.png",
+      "mediaType": "image"
     },
     {
       "id": "2026-12-07-fb-listening-to-recordings",
@@ -232,7 +234,9 @@
       "status": "pending",
       "text": "Changed something this week after listening back to real calls.\n\nIt used to ask for your name first. Sounded sensible. But it made the call feel like filling in a form, and you could hear people getting impatient.\n\nNow it asks what the problem is first and picks the name up along the way.\n\nShorter calls, better details.\n\nYou can't design this stuff on paper. You have to listen to it going wrong.\n\nhttps://pulsemint.co.uk",
       "link": "https://pulsemint.co.uk",
-      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement."
+      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement.",
+      "mediaUrl": "https://pulsemint.co.uk/social/problem-first.png",
+      "mediaType": "image"
     },
     {
       "id": "2026-12-09-li-who-its-not-for",
@@ -240,7 +244,9 @@
       "publishAt": "2026-12-09T12:40:00Z",
       "status": "pending",
       "text": "Who this is not for, since I would rather say it than waste anyone's afternoon.\n\nIf someone already answers your phone properly, you do not need me.\n\nIf your work comes entirely from one contract or one builder, you do not need me.\n\nIf your callers need a real decision on the spot, about safety or a price, an assistant taking a message is not going to cut it.\n\nIt earns its keep in one situation: you are on the tools, the phone rings, and that call currently hits voicemail and never comes back.\n\nIf that is not your problem, I am genuinely not the answer.",
-      "link": "https://pulsemint.co.uk"
+      "link": "https://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/not-for-everyone.png",
+      "mediaType": "image"
     },
     {
       "id": "2026-12-09-fb-who-its-not-for",
@@ -249,7 +255,9 @@
       "status": "pending",
       "text": "Who this isn't for:\n\nIf someone already answers your phone, you don't need it.\nIf all your work comes from one builder or one contract, you don't need it.\nIf callers need a price or a safety answer on the spot, a message won't do.\n\nIt's for one thing: you're on the tools, the phone rings, and that call goes to voicemail and never comes back.\n\nIf that's not your problem, fair enough.\n\nhttps://pulsemint.co.uk",
       "link": "https://pulsemint.co.uk",
-      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement."
+      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement.",
+      "mediaUrl": "https://pulsemint.co.uk/social/not-for-everyone.png",
+      "mediaType": "image"
     },
     {
       "id": "2026-12-11-li-christmas-shutdown",
@@ -257,7 +265,9 @@
       "publishAt": "2026-12-11T07:50:00Z",
       "status": "pending",
       "text": "Something worth sorting before the end of the month.\n\nMost small firms wind down over Christmas. The phone does not. Boilers still fail, pipes still go, and people still ring round on the 27th looking for anyone who will answer.\n\nThe usual plan is a voicemail greeting saying you are back on the 5th. Which politely tells a paying customer to go and find somebody else.\n\nYou do not have to work through it. You just have to know who rang, so you can decide what is worth driving out for and what can wait until January.\n\nThat is a much nicer problem to have than coming back to an empty diary.",
-      "link": "https://pulsemint.co.uk"
+      "link": "https://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/boilers-dont-know.png",
+      "mediaType": "image"
     },
     {
       "id": "2026-12-11-fb-christmas-shutdown",
@@ -266,7 +276,195 @@
       "status": "pending",
       "text": "Worth sorting before Christmas.\n\nYou wind down. The phone doesn't. Boilers still go, pipes still burst, and people still ring round on the 27th for anyone who'll answer.\n\nThe usual answer is a voicemail saying you're back on the 5th. Which politely tells a paying customer to ring someone else.\n\nYou don't have to work through it. You just need to know who rang, so you can pick what's worth going out for.\n\nhttps://pulsemint.co.uk",
       "link": "https://pulsemint.co.uk",
-      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement."
+      "note": "Link kept in the post body: posting a first comment needs pages_manage_engagement.",
+      "mediaUrl": "https://pulsemint.co.uk/social/boilers-dont-know.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-14-li-questions-to-ask",
+      "platform": "linkedin",
+      "publishAt": "2026-12-14T08:10:00Z",
+      "status": "pending",
+      "text": "BT started selling an AI receptionist to small businesses in October. RingCentral and Fasthosts have one too.\n\nSo in about a year this went from something nobody had heard of to something your phone provider will try to sell you.\n\nHere is what I would ask any of them, mine included, before handing over your number.\n\nDoes it tell callers it is an AI if they ask.\nDoes it quote prices or promise dates.\nWho keeps the recordings, and for how long.\nCan you keep the number you already have.\nHow quickly do the details actually reach you.\n\nThe answers vary a lot more than the prices do.",
+      "mediaUrl": "https://pulsemint.co.uk/social/questions-to-ask.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-14-fb-questions-to-ask",
+      "platform": "facebook",
+      "publishAt": "2026-12-14T18:40:00Z",
+      "status": "pending",
+      "text": "BT now sells an AI receptionist to small businesses. So do RingCentral and Fasthosts.\n\nA year ago nobody had heard of this. Now your phone provider will try to sell you one.\n\nBefore you hand your number to any of them, mine included, ask:\n\nDoes it admit it's an AI?\nDoes it quote prices?\nWho keeps the recordings?\nCan you keep your own number?\n\nThe answers vary more than the prices do.",
+      "mediaUrl": "https://pulsemint.co.uk/social/questions-to-ask.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-16-li-voicemail-greeting",
+      "platform": "linkedin",
+      "publishAt": "2026-12-16T12:40:00Z",
+      "status": "pending",
+      "text": "If you are not going to pay anyone to answer your phone, at least fix your voicemail greeting. Most of them are quietly costing people work.\n\nThe default says nothing. Please leave a message after the tone. So nobody does.\n\nWhat actually gets a callback is specific:\n\nYou have reached Dave, plumber in Lowestoft. I am on a job so I cannot pick up. Leave your name, your postcode and what the problem is, and I will ring you back today.\n\nThree things doing the work there. Who you are. Why you did not answer. Exactly what to say, and when you will ring.\n\nTakes two minutes and costs nothing.",
+      "mediaUrl": "https://pulsemint.co.uk/social/voicemail-greeting.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-16-fb-voicemail-greeting",
+      "platform": "facebook",
+      "publishAt": "2026-12-16T19:10:00Z",
+      "status": "pending",
+      "text": "Not paying anyone to answer your phone? At least fix your voicemail.\n\n\"Leave a message after the tone\" gets you nothing. Try this:\n\n\"You've reached Dave, plumber in Lowestoft. I'm on a job so I can't pick up. Leave your name, your postcode and what the problem is, and I'll ring you back today.\"\n\nWho you are. Why you didn't answer. What to say and when you'll ring.\n\nTwo minutes. Costs nothing.",
+      "mediaUrl": "https://pulsemint.co.uk/social/voicemail-greeting.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-18-li-missed-call-flow",
+      "platform": "linkedin",
+      "publishAt": "2026-12-18T07:50:00Z",
+      "status": "pending",
+      "text": "Somebody asked me to draw what actually happens when the phone rings and you cannot get to it. So I did.\n\nThe left hand side is what most small firms have today. Phone rings. Nobody can pick up. Caller gets a beep. They ring the next number on the list. Four steps to losing a job, and not one of them involves you doing anything wrong.\n\nThe right hand side is the same call where something picks up, asks what the job is, takes the number and the postcode, and sends it to you.\n\nSame missed call. Different ending. That is the whole of it.\n\nhttps://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/missed-call-flow.png",
+      "mediaType": "image",
+      "link": "https://pulsemint.co.uk"
+    },
+    {
+      "id": "2026-12-18-fb-missed-call-flow",
+      "platform": "facebook",
+      "publishAt": "2026-12-18T17:20:00Z",
+      "status": "pending",
+      "text": "Drew out what actually happens to a missed call.\n\nWhat most of us have: phone rings, nobody can get to it, caller gets a beep, they ring the next bloke. Four steps to losing a job and you did nothing wrong.\n\nThe other version: it picks up, asks what the job is, takes the number and postcode, sends it to you. You ring back when you're off the ladder.\n\nSame missed call. Different ending.\n\nhttps://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/missed-call-flow.png",
+      "mediaType": "image",
+      "link": "https://pulsemint.co.uk"
+    },
+    {
+      "id": "2026-12-21-li-christmas-phone-admin",
+      "platform": "linkedin",
+      "publishAt": "2026-12-21T08:10:00Z",
+      "status": "pending",
+      "text": "Five minutes of phone admin worth doing before you knock off for Christmas. None of it needs you to buy anything.\n\nChange your greeting to the actual date you are back. Not over the festive period. The date.\n\nDecide now what counts as an emergency for you. No heat, no water, water coming through a ceiling. Write it down so you are not deciding it on Boxing Day.\n\nIf someone is covering you, agree what they can and cannot promise. No prices, no dates.\n\nPut your out of hours number on your Google listing, not only on your website.\n\nAnd tell your regulars now rather than in January.",
+      "mediaUrl": "https://pulsemint.co.uk/social/christmas-phone-admin.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-21-fb-christmas-phone-admin",
+      "platform": "facebook",
+      "publishAt": "2026-12-21T18:40:00Z",
+      "status": "pending",
+      "text": "Five minutes of phone admin before you knock off.\n\nChange your greeting to the actual date you're back. Not \"the festive period\". The date.\n\nDecide now what counts as an emergency. No heat, no water, water through a ceiling. Write it down so you're not deciding it on Boxing Day.\n\nIf someone's covering you, agree what they can promise. No prices, no dates.\n\nPut your out of hours number on your Google listing, not just the website.",
+      "mediaUrl": "https://pulsemint.co.uk/social/christmas-phone-admin.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-23-li-what-it-gets-wrong",
+      "platform": "linkedin",
+      "publishAt": "2026-12-23T12:40:00Z",
+      "status": "pending",
+      "text": "Things my own assistant still gets wrong, since everyone selling this only ever tells you the good half.\n\nA strong accent and a noisy background together. A builder in a van with the radio going is a hard listen for anything, me included.\n\nPostcodes. People say them fast and run the letters together. It reads them back now, which helped a lot.\n\nCallers who ramble. It will turn a four minute story into three useful lines, which is fine, but it is not going to interrupt a worried customer.\n\nAnyone telling you this stuff is flawless has not sat and listened to enough calls.",
+      "mediaUrl": "https://pulsemint.co.uk/social/what-it-gets-wrong.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-23-fb-what-it-gets-wrong",
+      "platform": "facebook",
+      "publishAt": "2026-12-23T19:10:00Z",
+      "status": "pending",
+      "text": "What my own phone assistant still gets wrong, because everyone selling this only tells you the good half.\n\nThick accent and a noisy van together. Hard listen for anything, me included.\n\nPostcodes. People run the letters together. It reads them back now, which helped.\n\nRamblers. It'll turn a four minute story into three useful lines, but it won't interrupt a worried customer.\n\nAnyone telling you it's flawless hasn't listened to enough calls.",
+      "mediaUrl": "https://pulsemint.co.uk/social/what-it-gets-wrong.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-28-li-week-between",
+      "platform": "linkedin",
+      "publishAt": "2026-12-28T08:10:00Z",
+      "status": "pending",
+      "text": "This week is a strange one for a trade phone.\n\nHardly anybody rings about a kitchen they have been thinking about since October. Nearly everything coming in is broken, cold or leaking, and the person ringing has usually tried two numbers already that went to voicemail.\n\nSo the calls are fewer, they are worth more, and most of the competition is asleep until the fifth.\n\nIf you are picking up any work at all this week, the useful thing is not being available all day. It is finding out who rang within the hour, so you can choose the one worth getting dressed for.\n\nhttps://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/week-between.png",
+      "mediaType": "image",
+      "link": "https://pulsemint.co.uk"
+    },
+    {
+      "id": "2026-12-28-fb-week-between",
+      "platform": "facebook",
+      "publishAt": "2026-12-28T18:40:00Z",
+      "status": "pending",
+      "text": "Odd week for the phone, this one.\n\nNobody rings about a new kitchen between Christmas and New Year. Everything coming in is broken, cold or leaking, and they've usually tried two numbers already that went to voicemail.\n\nFewer calls, worth more, and half your competition is asleep till the 5th.\n\nYou don't need to be available all day. You just need to know who rang.\n\nhttps://pulsemint.co.uk",
+      "mediaUrl": "https://pulsemint.co.uk/social/week-between.png",
+      "mediaType": "image",
+      "link": "https://pulsemint.co.uk"
+    },
+    {
+      "id": "2026-12-30-li-four-things-wrong",
+      "platform": "linkedin",
+      "publishAt": "2026-12-30T12:40:00Z",
+      "status": "pending",
+      "text": "Four things I got wrong this year building a phone assistant for trades.\n\nI thought people would want a dashboard. They want a text message and nothing to log into.\n\nI thought the hard part was the voice. The hard part is knowing when to stop talking.\n\nI thought tradespeople were sceptical about AI. They are sceptical about being made to look daft in front of a customer, which is a different worry altogether and a fair one.\n\nI thought I would end up selling on features. Every real conversation I have had came back to one thing, which is the call that went to voicemail at half four on a Friday.",
+      "mediaUrl": "https://pulsemint.co.uk/social/four-things-wrong.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2026-12-30-fb-four-things-wrong",
+      "platform": "facebook",
+      "publishAt": "2026-12-30T19:10:00Z",
+      "status": "pending",
+      "text": "Four things I got wrong this year building this.\n\nThought people wanted a dashboard. They want a text and nothing to log into.\n\nThought the hard bit was the voice. It's knowing when to stop talking.\n\nThought trades were sceptical about AI. They're sceptical about looking daft in front of a customer. Fair enough.\n\nThought I'd sell on features. Every conversation came back to one missed call on a Friday afternoon.",
+      "mediaUrl": "https://pulsemint.co.uk/social/four-things-wrong.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2027-01-04-li-three-free-jobs",
+      "platform": "linkedin",
+      "publishAt": "2027-01-04T08:10:00Z",
+      "status": "pending",
+      "text": "Three jobs worth doing to your phone in the first week back. None of them cost anything.\n\nRing your own number from a phone that is not yours and listen to what a stranger actually gets. Most people have never done this.\n\nCheck your Google listing has the number you actually answer, and that the hours are not last year's.\n\nThen open your call log, go back a fortnight, and count the numbers you never rang back. The ones still sitting there.\n\nThat number tells you whether this is a problem worth spending money on. For plenty of people it will not be.\n\nhttps://pulsemint.co.uk/#calculator",
+      "mediaUrl": "https://pulsemint.co.uk/social/three-free-jobs.png",
+      "mediaType": "image",
+      "link": "https://pulsemint.co.uk/#calculator"
+    },
+    {
+      "id": "2027-01-04-fb-three-free-jobs",
+      "platform": "facebook",
+      "publishAt": "2027-01-04T18:40:00Z",
+      "status": "pending",
+      "text": "Three free jobs for your phone this week.\n\nRing your own number from a phone that isn't yours and listen to what a stranger gets. Most people never have.\n\nCheck your Google listing has the number you actually answer.\n\nThen count the numbers in your call log from the last fortnight that you never rang back.\n\nThat last number tells you if this is worth spending money on.\n\nhttps://pulsemint.co.uk/#calculator",
+      "mediaUrl": "https://pulsemint.co.uk/social/three-free-jobs.png",
+      "mediaType": "image",
+      "link": "https://pulsemint.co.uk/#calculator"
+    },
+    {
+      "id": "2027-01-06-li-turn-taking",
+      "platform": "linkedin",
+      "publishAt": "2027-01-06T12:40:00Z",
+      "status": "pending",
+      "text": "If you tried an automated phone system a few years ago and hated it, what changed since is not the voice.\n\nIt is the waiting.\n\nThe old ones worked in turns. You spoke, it thought, then it answered, and the gap in the middle was long enough to make you say hello twice.\n\nThe newer ones listen while they are talking, so you can cut across them and they stop, roughly the way a person does. That is most of the difference between something a customer puts up with and something that makes them hang up.\n\nSo if you are judging one, do not listen to how human the voice sounds. Talk over it and see what happens.",
+      "mediaUrl": "https://pulsemint.co.uk/social/turn-taking.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2027-01-06-fb-turn-taking",
+      "platform": "facebook",
+      "publishAt": "2027-01-06T19:10:00Z",
+      "status": "pending",
+      "text": "Tried a robot phone system a few years back and hated it? Here's what actually changed.\n\nNot the voice. The waiting.\n\nThe old ones worked in turns. You talk, it thinks, it answers, and the gap was long enough that you'd say hello twice.\n\nThe newer ones listen while they talk, so you can cut in and they stop, like a person does.\n\nJudging one? Don't listen to the voice. Talk over it and see what it does.",
+      "mediaUrl": "https://pulsemint.co.uk/social/turn-taking.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2027-01-08-li-ten-minute-test",
+      "platform": "linkedin",
+      "publishAt": "2027-01-08T07:50:00Z",
+      "status": "pending",
+      "text": "How to test any AI answering service in ten minutes, before you let it near a customer. Mine included.\n\nRing it and talk over it. See whether it stops.\nMumble a postcode and see whether it reads it back.\nAsk it straight out if it is a machine.\nAsk it what a job costs and see whether it invents a number.\nAsk it to book you in for Tuesday and see whether it promises something it cannot know.\n\nThen read whatever lands on your phone afterwards. If you would still have to ring the customer back to ask the basics, it has not done the job.\n\nThat tells you more than any demo will.",
+      "mediaUrl": "https://pulsemint.co.uk/social/ten-minute-test.png",
+      "mediaType": "image"
+    },
+    {
+      "id": "2027-01-08-fb-ten-minute-test",
+      "platform": "facebook",
+      "publishAt": "2027-01-08T17:20:00Z",
+      "status": "pending",
+      "text": "How to test any AI phone answering service in ten minutes. Mine included.\n\nRing it and talk over it. Does it stop?\nMumble a postcode. Does it read it back?\nAsk if it's a machine. Does it say yes?\nAsk what a job costs. Does it make a number up?\nAsk it to book Tuesday. Does it promise?\n\nThen read what lands on your phone. If you'd still have to ring the customer to ask the basics, it hasn't done its job.",
+      "mediaUrl": "https://pulsemint.co.uk/social/ten-minute-test.png",
+      "mediaType": "image"
     }
   ]
 }
