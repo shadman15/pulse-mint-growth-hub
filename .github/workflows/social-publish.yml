@@ -9,7 +9,10 @@ name: Publish social queue
 # the other then finds nothing to do.
 on:
   schedule:
-    - cron: '37 8,12,17,20 * * *'
+    # Hourly through the UK day. GitHub drops and delays scheduled runs, so
+    # four slots a day meant an item could wait hours past its publishAt and
+    # land near midnight. Hourly caps that wait at about an hour plus drift.
+    - cron: '5 7-20 * * *'
   workflow_run:
     workflows: ['Listen for leads']
     types: [completed]
