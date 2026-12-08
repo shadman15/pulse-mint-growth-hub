@@ -1,4 +1,54 @@
 User-agent: *
 Allow: /
 
+# Named explicitly so no crawler and no firewall rule has to guess.
+# These are the bots that decide whether Pulsemint can be named in an
+# AI assistant's answer. OAI-SearchBot feeds ChatGPT's search results,
+# Claude-SearchBot and Claude-User feed Claude's.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
 Sitemap: https://pulsemint.co.uk/sitemap.xml
