@@ -443,10 +443,12 @@
       "id": "2026-12-13-fb-google-listing",
       "platform": "facebook",
       "publishAt": "2026-12-13T17:00:00Z",
-      "status": "pending",
+      "status": "posted",
       "text": "Free job for the first week back: sort your Google listing.\n\nIt's often the first thing a customer sees. Before your website, before anything.\n\nRight main category (\"Plumber\", not \"Contractor\").\nA phone number you actually answer.\nThis year's opening hours.\nTen real photos of your work and your van.\nA reply to every review.\n\nTwenty minutes, no cost. When did you last check yours?",
       "mediaUrl": "https://pulsemint.co.uk/social/google-listing.png",
-      "mediaType": "image"
+      "mediaType": "image",
+      "postedAt": "2026-12-13T22:40:02.899Z",
+      "remoteId": "773344779189277_122191079918960635"
     },
     {
       "id": "2026-12-14-li-three-quotes",
