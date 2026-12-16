@@ -551,8 +551,10 @@
       "id": "2026-12-16-fb-christmas-greeting",
       "platform": "facebook",
       "publishAt": "2026-12-16T17:00:00Z",
-      "status": "pending",
-      "text": "Two minute job before you knock off for Christmas. Redo your voicemail.\n\n\"You're through to Dan. I'm away from the 24th, back on the 5th. If it's urgent, text me. Otherwise leave your name, postcode and what needs doing and I'll ring you the first week back.\"\n\nA date and a next step. People will wait for you if they know when you're back. They won't wait for silence.\n\nWhen are you actually stopping this year?"
+      "status": "posted",
+      "text": "Two minute job before you knock off for Christmas. Redo your voicemail.\n\n\"You're through to Dan. I'm away from the 24th, back on the 5th. If it's urgent, text me. Otherwise leave your name, postcode and what needs doing and I'll ring you the first week back.\"\n\nA date and a next step. People will wait for you if they know when you're back. They won't wait for silence.\n\nWhen are you actually stopping this year?",
+      "postedAt": "2026-12-16T17:49:37.718Z",
+      "remoteId": "773344779189277_122191461716960635"
     },
     {
       "id": "2026-12-18-li-before-you-arrive",
